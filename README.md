@@ -1,5 +1,11 @@
 # Tolino bookshelf
 
+[Open the Tolino project](https://ibuiltstuff.com/projekte/tolino)
+
+![Tolino bookshelf showing imported reading progress and a Gutenberg search](preview.png)
+
+The screenshot uses sample reading positions and catalogue results.
+
 I use a Tolino with KOReader. This independent browser companion reads selected progress files and lets me keep a small shelf without sharing the contents of my device.
 
 1. Copy your book’s `.sdr` folder to your computer. In the app, select its `metadata.epub.lua` or `metadata.pdf.lua` file. You can import several at once.
