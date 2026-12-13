@@ -1,0 +1,21 @@
+:root {
+  --ink:#fafaf2;
+  --paper:#104e89;
+  --orange:#ff702a;
+  --sans:system-ui,sans-serif;
+  --mono:ui-monospace,monospace;
+  font:500 16px/1.5 var(--sans);
+  color:var(--ink);
+  background:var(--paper);
+  background-image:linear-gradient(90deg, #abdeff0d 1px, transparent 1px),
+    linear-gradient(#abdeff0d 1px, transparent 1px);
+  background-size:24px 24px;
+}
+* { box-sizing:border-box }
+body,h1,h2,p { margin:0 }
+main { width:min(88vw,1150px); margin:0 auto; padding:clamp(20px,4vw,60px) 0 }
+h1 { font-size:clamp(32px,6vw,82px); line-height:1.04; letter-spacing:-.06em; margin-bottom:.65em }
+button,a,input { color:inherit; font:inherit }
+svg { display:block }
+:focus-visible { outline:3px solid #ffc8a4; outline-offset:3px }
+@media (forced-colors:active) { button,a { outline:1px solid ButtonText } }

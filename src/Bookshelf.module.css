@@ -1,0 +1,24 @@
+.layout{display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+.layout section{min-width:0;border-top:1px solid #e8f4ff8c;padding-top:24px;overflow-wrap:anywhere}
+.layout h2{font-size:clamp(23px,3vw,34px);line-height:1.1;letter-spacing:-.04em}
+.layout p{max-width:48ch;margin:15px 0}
+.layout button,.file input::file-selector-button{
+  background:#ff8b45;color:#1b2633;padding:10px 15px;border:0;min-height:44px;
+  font:700 16px/1.2 var(--sans);cursor:pointer;
+}
+.layout button{flex:none;white-space:nowrap}
+.layout button:hover,.file input::file-selector-button:hover{background:#ffae72}
+.layout button:disabled{opacity:.7;cursor:wait}
+.file{display:grid;gap:8px;font-size:14px}
+.file input{max-width:100%;min-width:0}
+.file input::file-selector-button{margin-right:12px}
+.layout form,.line{display:flex;align-items:center;gap:10px}
+.layout form input{border:0;width:100%;min-width:0;background:#f8f6e8;color:#092443;height:44px;padding:0 12px}
+.layout a{text-underline-offset:.2em}
+.line{padding:18px 0;border-top:1px solid #e8f4ff80;margin-top:12px;justify-content:space-between}
+.line strong,.line a{font-size:19px;line-height:1.2}
+.line span{display:block;color:#e3eff7;margin-top:5px;font-size:15px}
+.line progress{margin-top:8px;height:12px;width:min(180px,100%);accent-color:#ff8b45}
+.line button{background:#11365b;min-width:44px;color:white}
+.line button:hover{background:#162740}
+@media(max-width:820px){.layout{grid-template-columns:1fr;gap:48px}}
